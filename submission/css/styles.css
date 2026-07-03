@@ -579,5 +579,101 @@ footer strong {
 
   .products-grid {
     grid-template-columns: 1fr;
+    }
   }
+  /* ============================
+   WISHLIST
+   ============================ */
+#wishlist {
+  background: var(--pink-light);
 }
+
+.wishlist-form {
+  display: flex;
+  gap: 0.6rem;
+  max-width: 500px;
+  margin: 0 auto 2rem;
+}
+
+.wishlist-form input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border-radius: 2rem;
+  border: 2px solid var(--pink);
+  font-family: 'Nunito', sans-serif;
+}
+
+.wishlist-form button {
+  background: var(--pink);
+  color: var(--white);
+  border: none;
+  padding: 0.6rem 1.3rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#wishlist-list {
+  list-style: none;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#wishlist-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--white);
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius);
+  margin-bottom: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
+#wishlist-list button {
+  background: var(--dark);
+  color: var(--white);
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}/* ============================
+   ORDER FORM
+   ============================ */
+.order-form-wrap {
+  max-width: 500px;
+  margin: 2.5rem auto 0;
+  text-align: center;
+}
+
+#order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+#order-form input {
+  padding: 0.6rem 1rem;
+  border-radius: 2rem;
+  border: 2px solid var(--pink);
+  font-family: 'Nunito', sans-serif;
+}
+
+#order-form button {
+  background: var(--dark);
+  color: var(--white);
+  border: none;
+  padding: 0.7rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#order-feedback {
+  margin-top: 0.8rem;
+  font-weight: 700;
+}
+
+#order-feedback.success { color: green; }
+#order-feedback.error { color: crimson; }

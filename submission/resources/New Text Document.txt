@@ -1,0 +1,19 @@
+Implementation Notes — JackieKidsCloset CAT 2
+
+1. Loop-rendered content: "Trending This Week" section (#trending-grid) is
+   rendered from the trendingItems array using forEach() and createElement-style
+   templating in script.js.
+
+2. Add/remove elements: Wishlist section lets users type an item and add it
+   via createElement()/appendChild(); each item gets a remove button using
+   array splice + re-render, backed by DOM removal on redraw.
+
+3. Form validation: Quick Order Form (#order-form) uses event.preventDefault(),
+   reads .value from each field, validates name/item/phone format manually,
+   and writes feedback back via textContent (success or error message).
+
+4. localStorage persistence: Wishlist array is saved to localStorage as JSON
+   on every add/remove, and reloaded on page load — so it survives a refresh.
+
+5. Click-to-reveal banner: Clicking the hero banner (#banner-wrap) toggles
+   the "revealed" class using classList.toggle(), showing a caption overlay.

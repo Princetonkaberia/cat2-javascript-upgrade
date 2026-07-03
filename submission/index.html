@@ -32,10 +32,13 @@
         <p>Trendy, affordable clothes for children &amp; Gen Z — right here in Eastleigh.</p>
         <a href="#products" class="btn-main">Shop Now</a>
       </div>
-      <div class="hero-img-wrap">
-        <img src="images/banner.jpg" alt="JackieKidsCloset kids hoodie and pants set — real product photo" />
-        <span class="hero-badge">New In 🔥</span>
-      </div>
+      <div class="hero-img-wrap" id="banner-wrap">
+  <img src="images/banner.jpg" alt="JackieKidsCloset kids hoodie and pants set — real product photo" />
+  <span class="hero-badge">New In 🔥</span>
+  <div class="banner-caption">
+    <p>📸 Straight from our Eastleigh shop floor — new drops every single week!</p>
+  </div>
+</div>
     </div>
   </header>
 
@@ -110,6 +113,24 @@
 
       </div>
     </section>
+    <!-- ===== TRENDING (JS-rendered) ===== -->
+<section id="trending">
+  <h2 class="section-title">🔥 Trending This Week</h2>
+  <p class="section-sub">Fresh picks from our current stock — updated by script.js</p>
+  <div class="products-grid" id="trending-grid">
+    <!-- JS fills this in on page load -->
+  </div>
+</section>
+<!-- ===== WISHLIST (add/remove) ===== -->
+<section id="wishlist">
+  <h2 class="section-title">💖 My Wishlist</h2>
+  <p class="section-sub">Save items you're eyeing — comes back even after you close the tab</p>
+  <div class="wishlist-form">
+    <input type="text" id="wishlist-input" placeholder="e.g. Girls Bow Jeans" />
+    <button id="wishlist-add-btn" type="button">Add to Wishlist</button>
+  </div>
+  <ul id="wishlist-list"></ul>
+</section>
 
     <!-- ===== PRICING ===== -->
     <section id="pricing">
@@ -201,6 +222,16 @@
           <a href="https://www.facebook.com/jackienanaz" target="_blank">@jackienanaz</a>
         </div>
       </div>
+      <div class="order-form-wrap">
+    <h3 class="section-title" style="font-size:1.3rem;">Quick Order Form</h3>
+    <form id="order-form">
+      <input type="text" id="order-name" placeholder="Your name" />
+      <input type="text" id="order-phone" placeholder="Phone e.g. 0712345678" />
+      <input type="text" id="order-item" placeholder="Item you want" />
+      <button type="submit">Submit Order</button>
+    </form>
+    <p id="order-feedback"></p>
+  </div>
     </section>
 
   </main>
@@ -209,6 +240,6 @@
   <footer>
     <p>© 2026 <strong>JackieKidsCloset</strong> · Eastleigh, Nairobi · Made with ❤️ for Kenyan mamas</p>
   </footer>
-
+<script src="js/script.js"></script>
 </body>
-</html>
+</html >
